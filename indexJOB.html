@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Finder</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f4f4; }
+        header { background: #2c3e50; color: #fff; padding: 20px; text-align: center; }
+        nav { background: #34495e; padding: 10px; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; }
+        .container { width: 90%; margin: auto; padding: 20px; }
+        .section-title { font-size: 24px; margin-bottom: 10px; }
+        .job-card, .form-box { background: white; padding: 15px; margin-bottom: 15px; border-radius: 5px; }
+        .job-card h3 { margin: 0; }
+        form input, form textarea, form select { width: 100%; padding: 10px; margin: 10px 0; border-radius: 4px; border: 1px solid #ccc; }
+        form button { background: #2c3e50; color: white; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; }
+        footer { background: #2c3e50; color: white; text-align: center; padding: 15px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Job Finder</h1>
+    <p>Search and apply for jobs. Companies can post job openings easily.</p>
+</header>
+
+<nav>
+    <a href="#jobs">Job Listings</a>
+    <a href="#post-job">Post a Job</a>
+    <a href="#apply">Apply</a>
+</nav>
+
+<div class="container">
+
+    <section id="jobs">
+        <h2 class="section-title">Job Listings</h2>
+        <div class="job-card">
+            <h3>Web Developer</h3>
+            <p><strong>Company:</strong> TechWave</p>
+            <p><strong>Location:</strong> Remote</p>
+            <p>We are looking for an entry-level web developer who knows HTML and CSS.</p>
+        </div>
+
+        <div class="job-card">
+            <h3>Data Entry Assistant</h3>
+            <p><strong>Company:</strong> InfoHub</p>
+            <p><strong>Location:</strong> Noida</p>
+            <p>Basic typing and computer skills required.</p>
+        </div>
+    </section>
+
+    <section id="post-job">
+        <h2 class="section-title">Post a Job</h2>
+        <div class="form-box">
+            <form>
+                <input type="text" placeholder="Company Name" required>
+                <input type="text" placeholder="Job Title" required>
+                <textarea placeholder="Job Description" rows="5" required></textarea>
+                <input type="text" placeholder="Location" required>
+                <button type="submit">Submit Job</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="apply">
+        <h2 class="section-title">Apply for a Job</h2>
+        <div class="form-box">
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="text" placeholder="Job You Are Applying For" required>
+                <label>Upload Resume</label>
+                <input type="file" accept="application/pdf,application/msword,.doc,.docx" required>
+                <button type="submit">Apply</button>
+            </form>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>Job Finder © 2025. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
